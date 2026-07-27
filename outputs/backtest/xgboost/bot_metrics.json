@@ -1,0 +1,61 @@
+{
+  "scenarios": [
+    {
+      "execution": {
+        "slot_delay": 0,
+        "priority_fee_sol": 0.0003,
+        "tip_sol": 0.0002,
+        "slippage_bps": 100,
+        "position_sol": 1.0,
+        "exit_horizon_seconds": 60
+      },
+      "metrics": {
+        "trades": 1287,
+        "hit_rate": 0.29448329448329447,
+        "mean_roi": -0.020653792585971584,
+        "median_roi": -0.20624977493421037,
+        "total_pnl_sol": -27.224931058145554,
+        "worst_trade_sol": -0.9854673238063543,
+        "max_drawdown_sol": 35.565319249929466
+      }
+    },
+    {
+      "execution": {
+        "slot_delay": 1,
+        "priority_fee_sol": 0.0003,
+        "tip_sol": 0.0002,
+        "slippage_bps": 200,
+        "position_sol": 1.0,
+        "exit_horizon_seconds": 60
+      },
+      "metrics": {
+        "trades": 1287,
+        "hit_rate": 0.27972027972027974,
+        "mean_roi": -0.04208552179750709,
+        "median_roi": -0.19681508361689948,
+        "total_pnl_sol": -54.807566553391716,
+        "worst_trade_sol": -0.9855918731777168,
+        "max_drawdown_sol": 55.202100734969186
+      }
+    },
+    {
+      "execution": {
+        "slot_delay": 2,
+        "priority_fee_sol": 0.0003,
+        "tip_sol": 0.0002,
+        "slippage_bps": 300,
+        "position_sol": 1.0,
+        "exit_horizon_seconds": 60
+      },
+      "metrics": {
+        "trades": 1287,
+        "hit_rate": 0.28205128205128205,
+        "mean_roi": -0.03998443342083183,
+        "median_roi": -0.17937519591717932,
+        "total_pnl_sol": -52.10346581261055,
+        "worst_trade_sol": -0.9858362352841186,
+        "max_drawdown_sol": 52.57436110033651
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+data_root: D:/solana-sniper-data
+artifact_root: work/artifacts
+output_root: outputs
+duckdb:
+  memory_limit: 8GB
+  threads: 1
+  temp_directory: D:/solana-sniper-data/duckdb_tmp
+  preserve_insertion_order: false
+target_wallet: 5brv79eFZ2rGprXNvqgVJBkBptkkw8GJX1XydJyZLyAr
+quote_symbol: WSOL
+timezone: UTC

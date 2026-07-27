@@ -1,0 +1,29 @@
+{
+  "tokens_bought": 16163,
+  "mean_entry_sol": 9.342570144946784,
+  "median_entry_sol": 2.469135801,
+  "std_entry_sol": 57.284554784803184,
+  "mean_hold_seconds": 10.618873762376237,
+  "median_hold_seconds": 6.0,
+  "hit_rate": 0.6471534653465346,
+  "avg_win_sol": 4.528353621869408,
+  "avg_loss_sol": -0.42806704164626386,
+  "total_pnl_sol": 44916.68390604332,
+  "max_sell_count": 46,
+  "multi_exit_share": 0.9658479242714842,
+  "burn_events": 1,
+  "matched_tokens": 15927,
+  "mean_latency_seconds": 36.418534563948015,
+  "median_latency_seconds": 0.0,
+  "mean_latency_slots": 91.98970302002888,
+  "median_latency_slots": 0.0,
+  "zero_block_share": 0.7963207132542224,
+  "inblock_later_slot": 585,
+  "inblock_later_tx": 3603,
+  "inblock_same_tx": 1,
+  "inblock_before_or_unknown": 6,
+  "limitations": [
+    "In-block transaction position and same-bundle status require June blocks/Jito data.",
+    "P&L uses observed wallet cash flows and inclusive gas_native once per event."
+  ]
+}

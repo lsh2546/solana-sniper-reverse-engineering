@@ -1,0 +1,23 @@
+[project]
+name = "solana-sniper-reverse-engineering"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+  "duckdb>=1.5",
+  "pyarrow>=18",
+  "pandas>=2.2",
+  "numpy>=2.0",
+  "scikit-learn>=1.5",
+  "lightgbm>=4.5",
+  "xgboost>=3.0",
+  "shap>=0.46",
+  "matplotlib>=3.9",
+  "seaborn>=0.13",
+  "pyyaml>=6",
+]
+
+[project.scripts]
+sniper-part1 = "sniperbot.part1:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

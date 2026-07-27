@@ -1,0 +1,92 @@
+version: 1
+period:
+  start_utc: "2026-01-01T00:00:00Z"
+  end_utc: "2026-06-30T23:59:59Z"
+files:
+  half_year_dataset.tar:
+    url: http://65.21.203.147:48102/half_year_dataset.tar
+    expected_bytes: 41547509760
+    tier: core
+    local_policy: external_volume_only
+  5brv79e_activity.parquet:
+    url: http://154.12.118.112:48114/5brv79e_activity.parquet
+    expected_bytes: 12535961
+    expected_rows: 87007
+    sha256: 631594b81b5245b510cf1aff9e5630d371359d5fdcac9f46e258cd781f6780f4
+    tier: wallet
+  5brv79e_activity_txs.jsonl.gz:
+    url: http://154.12.118.112:48114/5brv79e_activity_txs.jsonl.gz
+    expected_bytes: 91781848
+    expected_rows: 87006
+    sha256: 3befb560f2ee838c0c6dcba8b1e1c6d0705a58f2fcd5eaaf4ed33649879d6e6a
+    tier: wallet
+  5brv79e_activity_txs_index.parquet:
+    url: http://154.12.118.112:48114/5brv79e_activity_txs_index.parquet
+    expected_bytes: 6766577
+    expected_rows: 87006
+    sha256: 8a88fe22c37b8d04d5bcd45d2295ce8e3725c47f6b7621b106f70b027cb6ffb5
+    tier: wallet
+  june_slots_index.parquet:
+    url: http://154.12.118.112:48110/june_slots_index.parquet
+    expected_rows: 720288
+    tier: june_blocks
+  jito_bundles.parquet:
+    url: http://154.12.118.112:48111/jito_bundles.parquet
+    expected_bytes: 1806573116
+    expected_rows: 43233650
+    tier: june_jito
+  jito_bundle_transactions.parquet:
+    url: http://154.12.118.112:48111/jito_bundle_transactions.parquet
+    expected_rows: 50323651
+    tier: june_jito
+  jito_bundle_tippers.parquet:
+    url: http://154.12.118.112:48111/jito_bundle_tippers.parquet
+    expected_rows: 43233650
+    tier: june_jito
+  pumpfun_trades.parquet:
+    url: http://154.12.118.112:48112/pumpfun_trades.parquet
+    expected_bytes: 17944584022
+    expected_rows: 133978933
+    tier: outcomes_only
+  mcap_candles.parquet:
+    url: http://154.12.118.112:48113/mcap_candles.parquet
+    expected_bytes: 2840322917
+    expected_rows: 60109034
+    tier: outcomes_only
+  bought_deploy_txs.jsonl.gz:
+    expected_bytes: 50815788
+    expected_rows: 15927
+    sha256: 7e8330baec69008d0271a8f153bd01bd819f1f29284e878b22c342a5535bff69
+    tier: core_positive
+  bought_deploy_txs_index.parquet:
+    expected_bytes: 1947279
+    expected_rows: 15927
+    sha256: 48c949e9bf3602c85cb4f19cea0eb093b112f9da03444289b069567a6a79850f
+    tier: core_positive
+  bought_deployers_activity.parquet:
+    expected_bytes: 656959815
+    expected_rows: 4912125
+    sha256: 1e76adf33430229313f9247d18e373c122982c8a51c372b807781b7fc29c8d3e
+    tier: core_positive
+  not_bought_deploy_txs.jsonl.gz:
+    expected_bytes: 14955899885
+    expected_rows: 5059880
+    sha256: da05d8d402fb410c368d9c09fb579053ec46ba0e48ab4d659f534996368ba6ea
+    tier: core_negative
+  not_bought_deploy_txs_index.parquet:
+    expected_bytes: 597044788
+    expected_rows: 5060494
+    sha256: cdd7844e244079e48189a37a3a7a7cd5c35b63ec51bc6a89b2cb7be6c189f683
+    tier: core_negative
+  not_bought_deployers_activity.parquet:
+    expected_bytes: 25284834617
+    expected_rows: 177398788
+    sha256: 04f06dc498a544e2a4c9c04f0f3423e1c76197191f41af70883322c340d3db61
+    tier: core_negative
+raw_blocks:
+  base_url: http://154.12.118.112:48110/batches/
+  first_batch: 0
+  last_batch: 2882
+  filename_template: batch_{batch:06d}.jsonl.zst
+  tier: june_blocks
+  local_policy: external_volume_only

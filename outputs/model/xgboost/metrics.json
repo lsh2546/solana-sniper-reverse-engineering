@@ -1,0 +1,42 @@
+{
+  "model_type": "xgboost",
+  "threshold": 0.9938619136810303,
+  "negative_keep_rate": 0.1,
+  "train_rows": 473700,
+  "validation_rows": 197873,
+  "test_rows": 260447,
+  "validation": {
+    "precision": 0.15384615384615385,
+    "recall": 0.36319018404907977,
+    "f1": 0.21613727637824023,
+    "pr_auc": 0.11146511520394223,
+    "roc_auc": 0.9436070206230585,
+    "prevalence": 0.0041188034749561585,
+    "entries": 1924
+  },
+  "validation_precision_operating_points": {
+    "0.5": {
+      "reachable": false
+    },
+    "0.8": {
+      "reachable": false
+    },
+    "0.9": {
+      "reachable": false
+    }
+  },
+  "test": {
+    "precision": 0.14515463917525773,
+    "recall": 0.27350427350427353,
+    "f1": 0.1896551724137931,
+    "pr_auc": 0.1005415176508799,
+    "roc_auc": 0.9263881798262104,
+    "prevalence": 0.004941504413565907,
+    "entries": 2425
+  },
+  "split": {
+    "train_end": 1781481599,
+    "validation_end": 1782086399,
+    "test_end": 1782863999
+  }
+}

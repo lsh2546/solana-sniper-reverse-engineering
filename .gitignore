@@ -1,0 +1,12 @@
+work/
+data/
+*.parquet
+*.jsonl
+*.jsonl.gz
+*.jsonl.zst
+*.tar
+*.duckdb
+__pycache__/
+.pytest_cache/
+.venv/
+.git-publish/

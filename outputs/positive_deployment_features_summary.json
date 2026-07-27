@@ -1,0 +1,14 @@
+{
+  "row_count": 15927,
+  "metadata_decoded": 15906,
+  "median_fee_sol": 0.00015731,
+  "median_compute_units": 200473.0,
+  "median_compute_unit_limit": 289410.0,
+  "median_signer_delta_sol": 3.03971224,
+  "median_signer_tokens": 96449438.144093,
+  "median_outer_transfer_sol": 0.001,
+  "ipfs_share": 0.4351729767062221,
+  "https_share": 0.9981164061028442,
+  "median_name_length": 12.0,
+  "median_symbol_length": 5.0
+}

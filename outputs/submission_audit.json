@@ -1,0 +1,62 @@
+{
+  "notebook": {
+    "path": "outputs/solana_sniper_pipeline.ipynb",
+    "code_cells_executed": 8,
+    "status": "passed",
+    "elapsed_seconds": 806.67,
+    "errors": 0,
+    "warnings": [
+      "LightGBM TreeExplainer API warning",
+      "Headless matplotlib canvas cannot display interactively"
+    ]
+  },
+  "writeup": {
+    "path": "outputs/kaggle_writeup_draft.md",
+    "word_count": 1169,
+    "limit": 3000,
+    "passed": true
+  },
+  "repository": {
+    "readme_reproduction_steps": true,
+    "dependencies_declared": true,
+    "required_dependencies_found": [
+      "duckdb",
+      "pyarrow",
+      "pandas",
+      "numpy",
+      "scikit-learn",
+      "lightgbm",
+      "xgboost",
+      "shap",
+      "matplotlib",
+      "pyyaml"
+    ],
+    "git_remote_configured": false,
+    "git_commit_present": false
+  },
+  "assets": {
+    "markdown_image_references_checked": 21,
+    "broken_references": 0,
+    "passed": true
+  },
+  "metric_consistency": {
+    "artifacts_checked": [
+      "README.md",
+      "outputs/solana_sniper_pipeline.ipynb",
+      "outputs/kaggle_writeup_draft.md"
+    ],
+    "lightgbm": {
+      "pr_auc": 0.09443,
+      "precision": 0.12839,
+      "recall": 0.33489,
+      "f1": 0.18562
+    },
+    "xgboost": {
+      "pr_auc": 0.10054,
+      "precision": 0.14515,
+      "recall": 0.27350,
+      "f1": 0.18966
+    },
+    "passed": true
+  }
+}

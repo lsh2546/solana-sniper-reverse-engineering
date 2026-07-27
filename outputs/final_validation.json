@@ -1,0 +1,37 @@
+{
+  "tar_match": true,
+  "temporal_leakage_rows": 0,
+  "files": {
+    "not_bought_deploy_txs.jsonl.gz": {
+      "bytes": 14955899885,
+      "rows": 5059880,
+      "sha256": "da05d8d402fb410c368d9c09fb579053ec46ba0e48ab4d659f534996368ba6ea",
+      "matches_tar": true
+    },
+    "not_bought_deploy_txs_index.parquet": {
+      "bytes": 597044788,
+      "rows": 5060494,
+      "sha256": "cdd7844e244079e48189a37a3a7a7cd5c35b63ec51bc6a89b2cb7be6c189f683",
+      "matches_tar": true
+    },
+    "not_bought_deployers_activity.parquet": {
+      "bytes": 25284834617,
+      "rows": 177398788,
+      "sha256": "04f06dc498a544e2a4c9c04f0f3423e1c76197191f41af70883322c340d3db61",
+      "matches_tar": true
+    },
+    "pumpfun_trades.parquet": {
+      "bytes": 17944584022,
+      "rows": 133978933
+    },
+    "mcap_candles.parquet": {
+      "bytes": 2840322917,
+      "rows": 60109034
+    }
+  },
+  "matrix": {
+    "rows": 5076421,
+    "positives": 15927,
+    "negatives": 5060494
+  }
+}

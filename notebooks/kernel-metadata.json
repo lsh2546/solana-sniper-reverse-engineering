@@ -1,0 +1,16 @@
+{
+  "id": "ljs2546/solana-sniper-zero-block-dna",
+  "title": "Zero-Block DNA: Solana Sniper Reverse Engineering",
+  "code_file": "solana_sniper_pipeline.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "solana-sniper-bot-reverse-engineering"
+  ],
+  "kernel_sources": []
+}
+
